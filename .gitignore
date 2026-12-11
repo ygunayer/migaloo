@@ -1,0 +1,24 @@
+# Saved data lives in WTF\...\SavedVariables, never here; ignore any copies that end up in the folder
+SavedVariables/
+Migaloo.lua.bak
+*.bak
+
+# Logo previews and scratch renders (the game uses the .tga files in media/)
+*.png
+!docs/**/*.png
+tools/out/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

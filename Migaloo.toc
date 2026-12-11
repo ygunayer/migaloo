@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Migaloo
+## IconTexture: Interface\AddOns\Migaloo\media\logo
+## Notes: Auction house flipping: finds volume peaks, break-even and realistic relist prices, and keeps a profit ledger across your characters. Named after the white humpback whale.
+## Author: you
+## Version: 1.0.0
+## SavedVariables: MigalooDB
+## OptionalDeps: Auctionator
+
+Core.lua
+Window.lua
+Analysis.lua
+Panel.lua
+Tab.lua
+Finder.lua
+Ledger.lua
+Settings.lua
+Minimap.lua
